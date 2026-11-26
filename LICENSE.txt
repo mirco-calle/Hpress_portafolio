@@ -1,0 +1,9 @@
+Copyright (c) 2026 Mirco Calle - HPress
+All rights reserved.
+
+This repository contains documentation, visual previews, and architectural
+overviews for portfolio and demonstration purposes only.
+
+No part of this project, its brand, assets, or referenced software may be
+copied, reproduced, redistributed, modified, or used commercially without
+explicit prior written permission from the author.
